@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>ViralExchange (Static MVP)</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a href="#home" class="brand">
+        <img src="logo.svg" alt="ViralExchange logo"/>
+        <span>ViralExchange <em>(MVP)</em></span>
+      </a>
+      <nav class="links">
+        <a href="#how">How it works</a>
+        <a href="#upload">Submit video</a>
+        <a href="#for-publishers">For publishers</a>
+        <a href="#faq">FAQ</a>
+        <a href="#terms">Terms</a>
+        <a href="#royalties">Royalties</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+      <a class="btn" href="#upload">Submit a video</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero wrap">
+      <div class="hero-copy">
+        <h1>Upload phone videos. We scout, sell &amp; share royalties when they go viral.</h1>
+        <p>Send us your raw clips. Our AI ranks their viral potential and matches them with social publishers. If a licensed repost earns, you get paid.</p>
+        <div class="chips">
+          <span class="chip">Creator-first</span>
+          <span class="chip">Rights-safe</span>
+          <span class="chip">AI-assisted</span>
+        </div>
+        <div class="cta">
+          <a class="btn" href="#upload">Submit a video</a>
+          <a class="btn outline" href="#how">See how it works</a>
+        </div>
+      </div>
+      <div class="hero-card card">
+        <div class="video-sim"></div>
+        <ul class="bullets">
+          <li>AI pre-screens for virality: hook, novelty, sentiment, watch-time.</li>
+          <li>We pitch to vetted social publishers and brands.</li>
+          <li>Transparent royalty share on monetised views.</li>
+          <li>Strict safety: ownership, privacy, and no minors requirement.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="how" class="band">
+      <div class="wrap grid-3">
+        <div class="card p">
+          <h3>1) Submit</h3>
+          <p>Upload your clip, add a title and context. Confirm you own it and that it was captured lawfully.</p>
+        </div>
+        <div class="card p">
+          <h3>2) AI + human review</h3>
+          <p>We score virality, screen for risk, and shortlist. You’ll see status in your dashboard (coming soon).</p>
+        </div>
+        <div class="card p">
+          <h3>3) License &amp; earn</h3>
+          <p>If a publisher buys a license and it monetises, we pay you royalties monthly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="upload" class="wrap narrow">
+      <h2>Submit your video</h2>
+      <p class="muted">Max 90 seconds. MP4/MOV recommended. This static demo simulates upload progress.</p>
+
+      <form id="uploadForm" class="stack">
+        <div class="grid-2">
+          <label> Your email
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label> Display name
+            <input type="text" name="displayName" placeholder="Creator handle">
+          </label>
+        </div>
+        <label> Video title
+          <input type="text" name="title" placeholder="e.g., Dog steals pizza on live TV" required>
+        </label>
+        <label> Context (what happens, where, when)
+          <textarea name="context" rows="4" placeholder="Short description to help reviewers and buyers"></textarea>
+        </label>
+        <label> Video file
+          <input id="fileInput" type="file" accept="video/*">
+        </label>
+
+        <div id="progressWrap" class="progress hidden">
+          <div id="bar" class="bar"></div>
+        </div>
+        <p id="progressText" class="muted hidden"></p>
+
+        <div class="grid-2">
+          <label class="row"><input id="own" type="checkbox"> <span>I am the owner/creator with the right to license this video.</span></label>
+          <label class="row"><input id="consent" type="checkbox"> <span>This footage was captured lawfully in public or has consent.</span></label>
+          <label class="row"><input id="minors" type="checkbox"> <span>No minors, or guardian consent is provided.</span></label>
+          <label class="row"><input id="tos" type="checkbox"> <span>I agree to the Submission Terms &amp; Royalty Policy.</span></label>
+        </div>
+
+        <button class="btn" type="submit">Send for review</button>
+        <p class="muted">Files are handled securely in the full version. This demo does not upload anywhere.</p>
+      </form>
+
+      <div class="card p mt">
+        <h3>Enable payouts</h3>
+        <p class="muted">Stripe Connect onboarding appears here in the full version.</p>
+        <form class="row gap">
+          <input type="email" placeholder="payouts@email.com" required>
+          <button class="btn outline" type="button" onclick="alert('Stripe Connect is disabled in the static demo')">Create Stripe Connect link</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="for-publishers" class="band">
+      <div class="wrap grid-2">
+        <div class="card p">
+          <h3>For creators</h3>
+          <ul class="bullets">
+            <li>Keep ownership. License per-platform, per-duration.</li>
+            <li>Transparent revenue share on monetised reposts.</li>
+            <li>Dashboard (soon): status, offers, payouts.</li>
+          </ul>
+        </div>
+        <div class="card p">
+          <h3>For publishers</h3>
+          <ul class="bullets">
+            <li>Pre-cleared clips with consent and model releases.</li>
+            <li>AI tags: topic, tone, hooks, predicted CTR/retention.</li>
+            <li>Simple licensing with payouts.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="wrap narrow">
+      <h2>FAQ</h2>
+      <div class="grid-2">
+        <div class="card p"><h4>How do royalties work?</h4><p>We share a percentage of net licensing revenue and platform monetisation received for your clip, paid monthly. You’ll see deal terms before approving a license.</p></div>
+        <div class="card p"><h4>What safety checks are required?</h4><p>You must own the clip and ensure it was captured lawfully. No minors without guardian proof. We run automated and human moderation.</p></div>
+        <div class="card p"><h4>What does the AI do?</h4><p>It scores likely retention/CTR, classifies content and flags risks. Humans make final decisions—AI never overrides policy.</p></div>
+        <div class="card p"><h4>Can I remove my video?</h4><p>Yes, unless it’s under an active license term. Removal requests are handled via support and reflected in future offers.</p></div>
+      </div>
+    </section>
+
+    <section id="terms" class="band">
+      <div class="wrap narrow">
+        <h2>Submission Terms (Draft)</h2>
+        <ul class="bullets">
+          <li>You keep ownership of your video. By submitting, you grant us a temporary, revocable licence to store, review, and pitch it to potential buyers.</li>
+          <li>We will not license your video without your explicit approval of a deal (scope, price, royalty share).</li>
+          <li>You confirm you own the video and it was captured lawfully. Where people are identifiable, you have consent or a clear public-interest basis.</li>
+          <li>You can request removal at any time unless under an active licence. Previous licences remain in force.</li>
+          <li>We may reject content that is unsafe, unlawful, or against policy.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="royalties" class="wrap narrow">
+      <h2>Royalty Policy (Draft)</h2>
+      <ul class="bullets">
+        <li>You receive <strong>X% of net revenue</strong> we actually receive for your licensed video (licence fees and related platform monetisation), after payment fees, chargebacks, and taxes.</li>
+        <li>Royalties are calculated monthly and paid via a verified payout method, subject to KYC and thresholds.</li>
+        <li>We will provide a simple statement for each paying licence. Disputes must be raised within 30 days of statement.</li>
+      </ul>
+    </section>
+
+    <section id="privacy" class="band">
+      <div class="wrap narrow">
+        <h2>Privacy Notice (Draft)</h2>
+        <ul class="bullets">
+          <li>We process your data to run submissions, licensing and payouts (legal bases: contract, legitimate interests, consent where required).</li>
+          <li>Videos are stored securely in cloud storage; access is restricted. You may request access/deletion of your personal data.</li>
+          <li>We use third-party processors (cloud hosting, payments, analytics). Contact: privacy@viralexchange.example.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot">
+      <p>© <span id="year"></span> ViralExchange Ltd. All rights reserved.</p>
+      <nav class="links">
+        <a href="#terms">Submission Terms</a>
+        <a href="#royalties">Royalty Policy</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#upload">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
